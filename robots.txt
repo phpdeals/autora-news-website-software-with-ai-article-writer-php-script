@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/autora-news-website-software-with-ai-article-writer-php-script/sitemap.xml
